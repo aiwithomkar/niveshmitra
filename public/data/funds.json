@@ -232,7 +232,7 @@
       "option": "Growth",
       "amfiCode": null,
       "isin": null,
-      "category": "nifty_50_index",
+      "category": "broad_index",
       "categoryLabel": "Nifty 50 Index",
       "assetClass": "equity",
       "assetClassSource": "fictional fixture",

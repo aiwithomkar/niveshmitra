@@ -1,7 +1,7 @@
 import { ShoppingCart, ArrowLeftRight, CalendarDays, ChartNoAxesCombined, ChartPie, ChevronRight, CircleHelp, Compass, ContactRound, HardDrive, Menu, ShieldCheck, UserRound, X } from 'lucide-react';
 import { Fragment, useState } from 'react';
 
-export default function AppShell({ children, page, profile, cartCount=0, portfolioCount = 0, onNavigate, onHelp, personaConfirmed = false, onDataSettings, storageError = null }) {
+export default function AppShell({ children, page, profile, catalogSource, cartCount=0, portfolioCount = 0, onNavigate, onHelp, personaConfirmed = false, onDataSettings, storageError = null }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const allowed = { profile: true, persona: Boolean(profile), discover: Boolean(personaConfirmed), cart:true, rebalance:true, checkins:true, portfolio: true };
   const steps = [
@@ -42,7 +42,7 @@ export default function AppShell({ children, page, profile, cartCount=0, portfol
         <div className="sidebar-message"><span className="sidebar-message-icon"><ShieldCheck size={22} /></span><h3>A little clarity.<br />A confident next step.</h3><p>Understand your options before you invest.</p></div>
         <button className="nav-item help-nav" onClick={openHelp}><CircleHelp size={19} /><span>How it works</span></button>
         <button className="nav-item help-nav" onClick={openDataSettings}><HardDrive size={19} /><span>Local data</span></button>
-        <div className="powered">PUBLIC FUND DATA BY <strong>bharosa<span>↗</span></strong></div>
+        <div className="powered">{catalogSource === 'Fictional demo catalog' ? <>SAMPLE DATA <strong>Demo catalog</strong></> : <>FUND DATA <strong>{catalogSource || 'Local catalog'}</strong></>}</div>
       </div>
     </aside>
     {menuOpen && <button className="menu-scrim" aria-label="Close navigation" onClick={() => setMenuOpen(false)} />}

@@ -287,6 +287,18 @@ export function createFundCatalogService({ loadCache = readCache, fetchFresh = f
       try { cached = await loadCache(); } catch { /* A broken cache must not prevent a fresh API request. */ }
       const key = typeof apiKey === 'string' ? apiKey.trim() : '';
       if (!key) {
+        if (cached?.source?.provider === 'Fictional demo catalog') {
+          // These are invented prices. Give this simulation a usable observation day
+          // without changing any real provider observation or its freshness rules.
+          const day = new Date(now()).toISOString().slice(0, 10);
+          return {
+            ...cached,
+            source: { ...cached.source, cutoffDate: day, retrievedAt: day + 'T00:00:00Z' },
+            funds: cached.funds.map(fund => ({
+              ...fund, nav: { ...fund.nav, date: day, freshness: 'recent', ageDays: 0 }
+            }))
+          };
+        }
         if (cached) return { ...cachedView(cached),
           refreshError: { code: 'api_key_unavailable', message: 'Showing the saved Bharosa snapshot; the API connection is unavailable.' } };
         throw catalogUnavailable();

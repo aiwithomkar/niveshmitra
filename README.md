@@ -2,7 +2,11 @@
 
 React fund discovery, investment planning and simulated portfolio for the Bharosa hackathon.
 
-Complete the investor questionnaire, explore the five fictional funds, review a simulated purchase and open the resulting portfolio. Fund prices and performance in the bundled catalog are invented. Built as a team project at the Bharosa financial copilot hackathon.
+![Eligible fictional funds after confirming a demo investor persona](docs/discover.png)
+
+## Walk through a simulated purchase
+
+Choose **Try an example**, build a persona, select an approach and confirm. Choose a demo fund, add an amount to the cart, review the purchase and open the portfolio. The sample catalog uses a simulated valuation date.
 
 ## Run locally
 

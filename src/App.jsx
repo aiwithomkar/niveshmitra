@@ -168,7 +168,7 @@ export default function App() {
   const budgetPortfolio=portfolioWithCartReservations(user.portfolio,user.cart,catalog?.funds,modal?.cartItem?.id);
   const dataSettings=()=>{setClearRequested(false);setModal({type:'data'});};
 
-  return <AppShell page={page} profile={profile} cartCount={user.cart.length} portfolioCount={valuation.holdings.length} onNavigate={navigate} onHelp={()=>setModal({type:'help'})} personaConfirmed={personaConfirmed} onDataSettings={dataSettings} storageError={local.error}>
+  return <AppShell catalogSource={catalog?.source?.provider} page={page} profile={profile} cartCount={user.cart.length} portfolioCount={valuation.holdings.length} onNavigate={navigate} onHelp={()=>setModal({type:'help'})} personaConfirmed={personaConfirmed} onDataSettings={dataSettings} storageError={local.error}>
     {local.error&&<div className="data-alert" role="status"><p>{local.error}</p><button className="text-button" onClick={local.retry}>Retry saving</button></div>}
     {actionError&&<div className="data-alert" role="alert"><p>{actionError}</p><button className="text-button" onClick={()=>setActionError('')}>Dismiss</button></div>}
     {notice&&page!=='portfolio'&&<div className="success-note" role="status"><span>{notice}</span><button className="text-button" onClick={()=>navigate('cart')}>View cart</button></div>}
