@@ -8,6 +8,12 @@ React fund discovery, investment planning and simulated portfolio for the Bharos
 
 Choose **Try an example**, build a persona, select an approach and confirm. Choose a demo fund, add an amount to the cart, review the purchase and open the portfolio. The sample catalog uses a simulated valuation date.
 
+<details><summary>See the portfolio after purchase confirmation</summary>
+
+![Simulated holdings after buying a fictional fund in the demo](docs/simulated-portfolio.png)
+
+</details>
+
 ## Run locally
 
 Node 22.12+ and npm.
