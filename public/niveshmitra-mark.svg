@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <title>Niveshmitra</title>
+  <defs><linearGradient id="blue" x1="9" y1="4" x2="57" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#3999FF"/><stop offset="1" stop-color="#1262DA"/></linearGradient></defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#blue)"/>
+  <path d="M18 45V22L38 43V20" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31 25L38 18L45 25" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="44" r="3" fill="#A8E8FF"/>
+</svg>

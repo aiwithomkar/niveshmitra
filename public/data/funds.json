@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "provider": "Fictional demo catalog",
+    "retrievedAt": "2026-11-01T00:00:00Z",
+    "cutoffDate": "2026-10-30",
+    "mode": "cached",
+    "limitedUniverse": true,
+    "selectionMethod": "Synthetic examples",
+    "discoveryQueries": [],
+    "coverage": "Five fictional funds for a simulated portfolio.",
+    "hasPartialData": false,
+    "truncatedQueries": []
+  },
+  "funds": [
+    {
+      "id": "demo-1",
+      "fundId": "sample-1",
+      "name": "Demo Liquid Fund",
+      "schemeName": "Demo Liquid Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "amfiCode": null,
+      "isin": null,
+      "category": "liquid",
+      "categoryLabel": "Liquid",
+      "assetClass": "debt",
+      "assetClassSource": "fictional fixture",
+      "active": true,
+      "nav": {
+        "value": 26,
+        "date": "2026-10-30",
+        "status": "available",
+        "freshness": "recent",
+        "ageDays": 1
+      },
+      "returns": {
+        "oneYear": {
+          "value": 26,
+          "status": "available",
+          "reason": null,
+          "kind": "total_return",
+          "date": "2026-10-30",
+          "startDate": "2025-10-31"
+        },
+        "threeYear": {
+          "value": 26,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2023-11-01"
+        },
+        "fiveYear": {
+          "value": 26,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2021-11-01"
+        }
+      },
+      "aum": {
+        "value": 26,
+        "date": "2026-09-30",
+        "status": "available",
+        "basis": "stored_fund_portfolio_value",
+        "freshness": "fresh",
+        "currency": "INR",
+        "unit": "rupee"
+      },
+      "expense": {
+        "value": null,
+        "date": null,
+        "status": "unavailable",
+        "basis": "stored_expense_observation"
+      },
+      "risk": null,
+      "minSip": null,
+      "lockIn": null,
+      "sourceWarnings": [],
+      "provenance": {
+        "query": "Demo Liquid Fund"
+      }
+    },
+    {
+      "id": "demo-2",
+      "fundId": "sample-2",
+      "name": "Demo Short Duration Fund",
+      "schemeName": "Demo Short Duration Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "amfiCode": null,
+      "isin": null,
+      "category": "short_duration",
+      "categoryLabel": "Short Duration",
+      "assetClass": "debt",
+      "assetClassSource": "fictional fixture",
+      "active": true,
+      "nav": {
+        "value": 27,
+        "date": "2026-10-30",
+        "status": "available",
+        "freshness": "recent",
+        "ageDays": 1
+      },
+      "returns": {
+        "oneYear": {
+          "value": 27,
+          "status": "available",
+          "reason": null,
+          "kind": "total_return",
+          "date": "2026-10-30",
+          "startDate": "2025-10-31"
+        },
+        "threeYear": {
+          "value": 27,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2023-11-01"
+        },
+        "fiveYear": {
+          "value": 27,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2021-11-01"
+        }
+      },
+      "aum": {
+        "value": 27,
+        "date": "2026-09-30",
+        "status": "available",
+        "basis": "stored_fund_portfolio_value",
+        "freshness": "fresh",
+        "currency": "INR",
+        "unit": "rupee"
+      },
+      "expense": {
+        "value": null,
+        "date": null,
+        "status": "unavailable",
+        "basis": "stored_expense_observation"
+      },
+      "risk": null,
+      "minSip": null,
+      "lockIn": null,
+      "sourceWarnings": [],
+      "provenance": {
+        "query": "Demo Short Duration Fund"
+      }
+    },
+    {
+      "id": "demo-3",
+      "fundId": "sample-3",
+      "name": "Demo Balanced Hybrid Fund",
+      "schemeName": "Demo Balanced Hybrid Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "amfiCode": null,
+      "isin": null,
+      "category": "balanced_hybrid",
+      "categoryLabel": "Balanced Hybrid",
+      "assetClass": "hybrid",
+      "assetClassSource": "fictional fixture",
+      "active": true,
+      "nav": {
+        "value": 28,
+        "date": "2026-10-30",
+        "status": "available",
+        "freshness": "recent",
+        "ageDays": 1
+      },
+      "returns": {
+        "oneYear": {
+          "value": 28,
+          "status": "available",
+          "reason": null,
+          "kind": "total_return",
+          "date": "2026-10-30",
+          "startDate": "2025-10-31"
+        },
+        "threeYear": {
+          "value": 28,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2023-11-01"
+        },
+        "fiveYear": {
+          "value": 28,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2021-11-01"
+        }
+      },
+      "aum": {
+        "value": 28,
+        "date": "2026-09-30",
+        "status": "available",
+        "basis": "stored_fund_portfolio_value",
+        "freshness": "fresh",
+        "currency": "INR",
+        "unit": "rupee"
+      },
+      "expense": {
+        "value": null,
+        "date": null,
+        "status": "unavailable",
+        "basis": "stored_expense_observation"
+      },
+      "risk": null,
+      "minSip": null,
+      "lockIn": null,
+      "sourceWarnings": [],
+      "provenance": {
+        "query": "Demo Balanced Hybrid Fund"
+      }
+    },
+    {
+      "id": "demo-4",
+      "fundId": "sample-4",
+      "name": "Demo Nifty 50 Index Fund",
+      "schemeName": "Demo Nifty 50 Index Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "amfiCode": null,
+      "isin": null,
+      "category": "nifty_50_index",
+      "categoryLabel": "Nifty 50 Index",
+      "assetClass": "equity",
+      "assetClassSource": "fictional fixture",
+      "active": true,
+      "nav": {
+        "value": 29,
+        "date": "2026-10-30",
+        "status": "available",
+        "freshness": "recent",
+        "ageDays": 1
+      },
+      "returns": {
+        "oneYear": {
+          "value": 29,
+          "status": "available",
+          "reason": null,
+          "kind": "total_return",
+          "date": "2026-10-30",
+          "startDate": "2025-10-31"
+        },
+        "threeYear": {
+          "value": 29,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2023-11-01"
+        },
+        "fiveYear": {
+          "value": 29,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2021-11-01"
+        }
+      },
+      "aum": {
+        "value": 29,
+        "date": "2026-09-30",
+        "status": "available",
+        "basis": "stored_fund_portfolio_value",
+        "freshness": "fresh",
+        "currency": "INR",
+        "unit": "rupee"
+      },
+      "expense": {
+        "value": null,
+        "date": null,
+        "status": "unavailable",
+        "basis": "stored_expense_observation"
+      },
+      "risk": null,
+      "minSip": null,
+      "lockIn": null,
+      "sourceWarnings": [],
+      "provenance": {
+        "query": "Demo Nifty 50 Index Fund"
+      }
+    },
+    {
+      "id": "demo-5",
+      "fundId": "sample-5",
+      "name": "Demo Flexi Cap Fund",
+      "schemeName": "Demo Flexi Cap Fund",
+      "plan": "Direct",
+      "option": "Growth",
+      "amfiCode": null,
+      "isin": null,
+      "category": "flexi_cap",
+      "categoryLabel": "Flexi Cap",
+      "assetClass": "equity",
+      "assetClassSource": "fictional fixture",
+      "active": true,
+      "nav": {
+        "value": 30,
+        "date": "2026-10-30",
+        "status": "available",
+        "freshness": "recent",
+        "ageDays": 1
+      },
+      "returns": {
+        "oneYear": {
+          "value": 30,
+          "status": "available",
+          "reason": null,
+          "kind": "total_return",
+          "date": "2026-10-30",
+          "startDate": "2025-10-31"
+        },
+        "threeYear": {
+          "value": 30,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2023-11-01"
+        },
+        "fiveYear": {
+          "value": 30,
+          "status": "available",
+          "reason": null,
+          "kind": "cagr",
+          "date": "2026-10-30",
+          "startDate": "2021-11-01"
+        }
+      },
+      "aum": {
+        "value": 30,
+        "date": "2026-09-30",
+        "status": "available",
+        "basis": "stored_fund_portfolio_value",
+        "freshness": "fresh",
+        "currency": "INR",
+        "unit": "rupee"
+      },
+      "expense": {
+        "value": null,
+        "date": null,
+        "status": "unavailable",
+        "basis": "stored_expense_observation"
+      },
+      "risk": null,
+      "minSip": null,
+      "lockIn": null,
+      "sourceWarnings": [],
+      "provenance": {
+        "query": "Demo Flexi Cap Fund"
+      }
+    }
+  ],
+  "errors": []
+}

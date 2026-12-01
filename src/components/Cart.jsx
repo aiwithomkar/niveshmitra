@@ -1,0 +1,14 @@
+import { ArrowRight, ShoppingCart, Trash2 } from 'lucide-react';
+import { FundMark } from './FundDetails.jsx';
+import FundIllustration from './FundIllustration.jsx';
+import { money } from '../lib/format.mjs';
+
+export default function Cart({cart,catalog,profile,confirmed,onDiscover,onEdit,onRemove,onReview,busy,onPersona}) {
+  const total=cart.reduce((sum,item)=>sum+item.amount,0);
+  return <section className="cart-section"><div className="explorer-heading"><div><span className="eyebrow">YOUR CHOICES, ONE REVIEW</span><h1>Your cart</h1><p>Nothing is invested yet. Review your choices, then confirm them together.</p></div><button className="secondary-button" onClick={onDiscover}>Keep exploring<ArrowRight size={16}/></button></div>
+    {!cart.length?<div className="portfolio-empty"><span className="empty-icon"><ShoppingCart size={28}/></span><h2>A little planning before you buy.</h2><p>Discover funds, explore the illustrations, and add your choices here.</p><button className="primary-button" onClick={onDiscover}>Discover funds<ArrowRight size={16}/></button></div>:<>
+      <div className="cart-layout"><div className="cart-items">{cart.map(item=>{const fund=catalog?.funds?.find(value=>value.id===item.fundId);return <article className="cart-item" key={item.id}><div className="cart-item-heading"><FundMark fund={fund||{name:'Unavailable fund'}}/><div><h2>{fund?.name||`Fund ${item.fundId}`}</h2><p>{fund?.categoryLabel||'Refresh fund data'} · Direct · Growth</p></div><button className="icon-button" aria-label={`Remove ${fund?.name||item.fundId} from cart`} onClick={()=>onRemove(item.id)}><Trash2 size={17}/></button></div><div className="cart-item-amount"><span>One purchase today<strong>{money(item.amount,2)}</strong></span><button className="text-button" disabled={!fund||!confirmed} onClick={()=>onEdit(item)}>Edit amount</button></div>{fund&&<FundIllustration fund={fund} monthlyAmount={item.amount} compact/>}<p className="small-copy">The illustration assumes this amount every month. Checkout makes one simulated purchase.</p></article>;})}</div>
+      <aside className="cart-summary"><span className="eyebrow">PURCHASE SUMMARY</span><h2>{cart.length} fund{cart.length===1?'':'s'} selected</h2><div><span>Total to invest today</span><strong>{money(total,2)}</strong></div>{profile&&<p>Your monthly plan is {money(profile.monthlyAmount)}.{total>profile.monthlyAmount?' This cart is above that amount. You can edit it before confirming.':''}</p>}<p>We’ll check the latest available NAVs before you confirm. Your portfolio changes only after confirmation.</p>{confirmed?<button className="primary-button full-button" disabled={busy} onClick={onReview}>{busy?'Preparing review…':'Review purchase'}<ArrowRight size={16}/></button>:<button className="primary-button full-button" onClick={onPersona}>Review your persona<ArrowRight size={16}/></button>}<small>Simulation only · No money moves</small></aside></div>
+    </>}
+  </section>;
+}
