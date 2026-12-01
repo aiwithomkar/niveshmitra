@@ -8,7 +8,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "data:refresh": "node --env-file-if-exists=.env scripts/prepare-fund-catalog.mjs --refresh"
+    "data:refresh": "node --env-file-if-exists=.env scripts/prepare-fund-catalog.mjs --refresh",
+    "test:e2e": "playwright test"
   },
   "keywords": [],
   "author": "",
@@ -21,5 +22,8 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "vite": "^8.3.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
   }
 }
